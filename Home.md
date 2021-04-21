@@ -10,6 +10,9 @@ a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respe
 4. The build system assembling all the parts and compiling the binary is installed (top-level fst + make file)
 
 
+## Overview of reading parsed outpu
+
+
 ## Overview of generating forms
 
 1. As in building the parser, **rules and stems** are read from files using  `readstemrow` and `readrulerow` functions  that dispatch to methods specific to a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respectively. 

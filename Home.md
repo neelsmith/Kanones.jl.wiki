@@ -1,10 +1,12 @@
 
 ## Overview of building SFST parser
 
-1. FST source is copied over (generic fst symbols, and project-specific alphabet).  Currently, from local files;  should also offer (and default to) reading over the internet from Kanones.jl repository.
-2. Rules and stems go through a parallel pipeline:
+1. **FST source** is added. Generic fst symbols are copied in, and project-specific alphabet is composed from the dataset objects orthography.  Currently, FST symbols are copied from local files;  should also offer (and default to) reading over the internet from Kanones.jl repository.
+2. Rules and stems go through a parallel pipeline.  `readstemrow` and `readrulerow` functions dispatch to methods specific to 
+a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respectively.  
+3. `<: Stem` and `<: Rule` objects can be piped into the `fst` function to generate strings of SFST.  An application could look like:
     - `read[stem|rule]row(KanonesIO, delimitedrow) |> fst`
-3. Build system installed (top-level fst + make file)
+4. The build system assembling all the parts and compiling the binary is installed (top-level fst + make file)
 
 
-##
+## Overview of generating forms

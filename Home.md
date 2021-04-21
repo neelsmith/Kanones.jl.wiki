@@ -9,7 +9,9 @@ a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respe
 4. The build system assembling all the parts and compiling the binary is installed (top-level fst + make file)
 
 
-## Overview of reading parsed outpu
+## Overview of reading parsed output
+
+if `r` is a rule, then  `Kanones.FstBuilder.fst(r, ORTHOGRAPHY)` composes fst for it.
 
 
 ## Overview of generating forms

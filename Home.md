@@ -11,9 +11,10 @@ a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respe
 
 ## Overview of reading parsed output
 
-Each line of parsed output is parsed into an `Analysis` object which encapsulates the result as a URN for the morphological form, and a URN for the lexeme.
+Top-level parsing in `parse.jl`:
 
-The `analysisforline` function uses a dictionary keyed by analysis type to look up a function that can parse a particular type of analysis.  (The dictionary is created by the function `functionfollowsform`.)
+- Each line of parsed output is parsed into an `Analysis` object which encapsulates the result as a URN for the morphological form, and a URN for the lexeme.
+- The `analysisforline` function uses a dictionary keyed by analysis type to look up a function that can parse a particular type of analysis.  (The dictionary is created by the function `functionfollowsform`.)
 
 
 

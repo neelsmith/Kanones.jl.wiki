@@ -11,7 +11,10 @@ a `KanonesIO` type.  These create objects that are `<: Stem` and `<: Rule` respe
 
 ## Overview of reading parsed output
 
-if `r` is a rule, then  `Kanones.FstBuilder.fst(r, ORTHOGRAPHY)` composes fst for it.
+Each line of parsed output is parsed into an `Analysis` object which encapsulates the result as a URN for the morphological form, and a URN for the lexeme.
+
+
+
 
 
 ## Overview of generating forms

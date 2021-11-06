@@ -1,4 +1,4 @@
-These are just brief technical reminders to myself on how parts of the system are implemented.  A real user's guide and API documentation are in the `docs` directory for building with `Documenter.jl`.  (I plan to publish that documentation on ghpages once the 0.1 milestone is passed.)
+These are just brief technical reminders to myself on how parts of the system are implemented.  A real user's guide and API documentation are being developed in the `docs` directory for building with `Documenter.jl`. Documentation for releases are published at [https://neelsmith.github.io/Kanones.jl/stable/](https://neelsmith.github.io/Kanones.jl/stable/).
 
 ## Overview of building SFST parser
 
